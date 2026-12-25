@@ -1,0 +1,4 @@
+@import "tailwindcss";
+body{background:#101416;color:#e4e9e7;font-family:"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+input,select,textarea{background:#101416;border:1px solid #2a3236;border-radius:6px;padding:7px 9px;width:100%;color-scheme:dark}
+th,td{padding:8px;text-align:left;border-bottom:1px solid #2a3236}
