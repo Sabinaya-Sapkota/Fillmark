@@ -2,7 +2,7 @@
 An offline trading journal for Windows. No account, no cloud.
 
 ## Features
-Trade add/edit/duplicate/delete/search, performance statistics, equity curve, local backup.
+Trade management with screenshots, dashboard and analytics, calendar, journal, strategies, trading sessions, multiple accounts, templates, CSV import/export, JSON restore, attachments, light theme, keyboard shortcuts.
 
 ## Screenshots
 _To be added._
